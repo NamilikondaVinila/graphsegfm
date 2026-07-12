@@ -1,0 +1,12 @@
+[2026-07-12 12:16:50] INFO [mock_verification_run]: Initializing GraphSegFM Milestone 1 Baselines...
+[2026-07-12 12:16:50] INFO [mock_verification_run]: Loaded config: {'experiment': {'name': 'mock_verification_run', 'seed': 42, 'use_gpu': True}, 'data': {'dataset_name': 'monuseg', 'data_dir': 'datasets/monuseg', 'image_size': [512, 512], 'batch_size': 2, 'val_split': 0.2, 'num_workers': 0}, 'preprocessing': {'normalize': True, 'normalize_type': 'min_max', 'clahe': True, 'clahe_clip_limit': 2.0, 'clahe_grid_size': [8, 8]}, 'training': {'epochs': 2, 'lr': 0.001, 'weight_decay': 0.0001, 'checkpoint_dir': 'outputs/checkpoints', 'log_dir': 'outputs/logs', 'val_interval': 1, 'save_interval': 5}}
+[2026-07-12 12:16:50] INFO [mock_verification_run]: Using compute device: cpu
+[2026-07-12 12:16:50] INFO [mock_verification_run]: Loading Datasets...
+[2026-07-12 12:16:50] INFO [mock_verification_run]: Train Dataset Length: 20 samples
+[2026-07-12 12:16:50] INFO [mock_verification_run]: Val Dataset Length: 5 samples
+[2026-07-12 12:16:52] INFO [mock_verification_run]: Starting Training for 2 epochs...
+[2026-07-12 12:16:58] INFO [mock_verification_run]: Epoch [1/2] - Train Loss: 0.4850 | Val Loss: 0.6286 | Val Dice: 0.9747
+[2026-07-12 12:16:58] INFO [mock_verification_run]: New best model saved to outputs/checkpoints\best_model.pth with Dice: 0.9747
+[2026-07-12 12:17:05] INFO [mock_verification_run]: Epoch [2/2] - Train Loss: 0.3782 | Val Loss: 0.4717 | Val Dice: 0.9800
+[2026-07-12 12:17:05] INFO [mock_verification_run]: New best model saved to outputs/checkpoints\best_model.pth with Dice: 0.9800
+[2026-07-12 12:17:05] INFO [mock_verification_run]: Training complete.

@@ -1,0 +1,13 @@
+[2026-07-12 12:30:55] INFO [mock_verification_eval_eval]: Initializing GraphSegFM Evaluation & Visualizer...
+[2026-07-12 12:30:55] INFO [mock_verification_eval_eval]: Using compute device: cpu
+[2026-07-12 12:30:55] INFO [mock_verification_eval_eval]: Validation Dataset length: 5
+[2026-07-12 12:30:55] INFO [mock_verification_eval_eval]: Loading checkpoint weights from: outputs/checkpoints\best_model.pth
+[2026-07-12 12:30:55] INFO [mock_verification_eval_eval]: Visualizations will be saved to: outputs/val_results
+[2026-07-12 12:30:57] INFO [mock_verification_eval_eval]: [1/5] Sample mock_val_0 - Dice: 0.9801 | Saved: outputs/val_results\comparison_mock_val_0.png
+[2026-07-12 12:30:58] INFO [mock_verification_eval_eval]: [2/5] Sample mock_val_1 - Dice: 0.9800 | Saved: outputs/val_results\comparison_mock_val_1.png
+[2026-07-12 12:30:59] INFO [mock_verification_eval_eval]: [3/5] Sample mock_val_2 - Dice: 0.9802 | Saved: outputs/val_results\comparison_mock_val_2.png
+[2026-07-12 12:30:59] INFO [mock_verification_eval_eval]: [4/5] Sample mock_val_3 - Dice: 0.9823 | Saved: outputs/val_results\comparison_mock_val_3.png
+[2026-07-12 12:31:00] INFO [mock_verification_eval_eval]: [5/5] Sample mock_val_4 - Dice: 0.9785 | Saved: outputs/val_results\comparison_mock_val_4.png
+[2026-07-12 12:31:00] INFO [mock_verification_eval_eval]: === Evaluation Complete ===
+[2026-07-12 12:31:00] INFO [mock_verification_eval_eval]: Average Val Loss: 0.4718
+[2026-07-12 12:31:00] INFO [mock_verification_eval_eval]: Average Val Dice Score: 0.9802
